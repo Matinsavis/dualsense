@@ -15,7 +15,7 @@ import LangSwitcher from './LangSwitcher.vue'
         <LangSwitcher />
         <DarkModeSwitch />
         <Tooltip>
-          <a href="https://github.com/sponsors/daidr" target="_blank" class="dou-icon-link" title="GitHub Sponsors" aria-label="GitHub Sponsors">
+          <a href="https://github.com/sponsors/matinsavis" target="_blank" class="dou-icon-link" title="GitHub Sponsors" aria-label="GitHub Sponsors">
             <div class="i-mingcute-hand-heart-line" />
           </a>
           <template #popper>
@@ -24,7 +24,7 @@ import LangSwitcher from './LangSwitcher.vue'
         </Tooltip>
 
         <Tooltip>
-          <a href="https://github.com/daidr/dualsense-tester" target="_blank" class="dou-icon-link" title="GitHub" aria-label="GitHub">
+          <a href="https://github.com/matinsavis/dualsense" target="_blank" class="dou-icon-link" title="GitHub" aria-label="GitHub">
             <div class="i-mingcute-github-line" />
           </a>
           <template #popper>

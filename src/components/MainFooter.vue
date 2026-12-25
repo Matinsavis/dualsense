@@ -16,7 +16,7 @@ const upgradeStore = useUpgradeStore()
             <span>{{ new Date().getFullYear() }}</span>
           </template>
           <template #author>
-            <a href="http://im.daidr.me" target="_blank" class="dou-sc-link">daidr</a>
+            <a href="http://matinsavis.ir" target="_blank" class="dou-sc-link">daidr</a>
           </template>
         </i18n-t>
       </div>

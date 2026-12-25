@@ -15,7 +15,7 @@ import LangSwitcher from './LangSwitcher.vue'
         <LangSwitcher />
         <DarkModeSwitch />
         <Tooltip>
-          <a href="https://github.com/sponsors/matinsavis" target="_blank" class="dou-icon-link" title="GitHub Sponsors" aria-label="GitHub Sponsors">
+          <a href="https://t.me/matinsavis" target="_blank" class="dou-icon-link" title="GitHub Sponsors" aria-label="GitHub Sponsors">
             <div class="i-mingcute-hand-heart-line" />
           </a>
           <template #popper>

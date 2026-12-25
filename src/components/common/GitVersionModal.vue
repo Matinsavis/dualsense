@@ -49,7 +49,7 @@ const timeString = computed(() => {
     </template>
   </div>
   <LabeledValue label="repo">
-    <a :href="repoUrl" target="_blank">{{ `${owner}/${repo}` }}</a>
+    <a :href="repoUrl" target="_blank">matinsavis/dualsense</a>
   </LabeledValue>
   <LabeledValue label="branch">
     <a :href="branchUrl" target="_blank">{{ branch }}</a>

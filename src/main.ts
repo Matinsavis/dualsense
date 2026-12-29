@@ -4,7 +4,7 @@ import { createPinia } from 'pinia'
 
 import { createApp, vaporInteropPlugin } from 'vue'
 import { createI18n } from 'vue-i18n'
-import { getAvailableLanguages, getPreferredLanguage } from '@/utils/lang.util'
+import { getAvailableLanguages, getInitialLanguage } from '@/utils/lang.util'
 
 import App from './App.vue'
 import './assets/main.scss'
@@ -23,9 +23,17 @@ app.use(FloatingVue)
 app.use(vaporInteropPlugin)
 
 // #region I18n
-let lang = localStorage.getItem('lang') || navigator.language
-if (!getAvailableLanguages().includes(lang)) {
-  lang = getPreferredLanguage(navigator.languages)
+const savedLang = localStorage.getItem('lang')
+let lang = savedLang || navigator.language
+if (!savedLang || !getAvailableLanguages().includes(savedLang)) {
+  let timeZone: string | undefined
+  try {
+    timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone
+  }
+  catch {
+    timeZone = undefined
+  }
+  lang = getInitialLanguage(navigator.languages, timeZone)
   localStorage.setItem('lang', lang)
 }
 

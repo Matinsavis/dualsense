@@ -34,3 +34,13 @@ export function getPreferredLanguage(languages: readonly string[]): string {
   }
   return 'en-US'
 }
+
+export function getInitialLanguage(languages: readonly string[], timeZone?: string): string {
+  const availableLanguages = getAvailableLanguages()
+
+  if (timeZone === 'Asia/Tehran') {
+    return availableLanguages.includes('fa-IR') ? 'fa-IR' : 'en-US'
+  }
+
+  return getPreferredLanguage(languages)
+}

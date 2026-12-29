@@ -25,11 +25,11 @@ export const usePageStore = defineStore('page', () => {
   const seoMeta = computed(() => {
     if (i18n.locale.value.toLowerCase().startsWith('fa')) {
       return {
-        title: 'تست آنلاین دسته PS5 و DualSense | PadCheck',
-        description: 'تست آنلاین دسته PS5 و DualSense؛ بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها، ویبره و سلامت دسته پلی‌استیشن بدون نصب برنامه.',
+        title: 'پدچک | تست آنلاین دسته PS5 و DualSense',
+        description: 'پدچک تستر رایگان و آنلاین دسته PS5 و DualSense؛ بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها، ویبره و سلامت دسته پلی‌استیشن بدون نصب برنامه.',
         ogLocale: 'fa_IR',
-        ogTitle: 'تست دسته PS5 آنلاین | PadCheck',
-        ogDescription: 'سلامت دسته PS5 و دوال‌سنس خود را آنلاین بررسی کنید؛ تست آنالوگ، دریفت، دکمه‌ها، تریگرها و ویبره.',
+        ogTitle: 'پدچک | تست دسته PS5 آنلاین',
+        ogDescription: 'با پدچک سلامت دسته PS5 و دوال‌سنس خود را آنلاین بررسی کنید؛ تست آنالوگ، دریفت، دکمه‌ها، تریگرها و ویبره.',
         lang: 'fa',
         direction: 'rtl' as const,
       }

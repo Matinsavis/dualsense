@@ -4,12 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <!-- Primary SEO -->
-  <title>تست دسته PS5 آنلاین | PadCheck | Online Roller Tester</title>
+  <title>تست آنلاین دسته PS5 و DualSense | PadCheck</title>
   <meta
     name="description"
-    content="تست آنلاین دسته PS5 و DualSense بدون نصب برنامه؛ بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها، ویبره و عملکرد دسته پلی‌استیشن."
+    content="تست آنلاین دسته PS5 و DualSense؛ بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها، ویبره و سلامت دسته پلی‌استیشن بدون نصب برنامه."
   >
   <meta name="robots" content="index, follow">
   <meta name="googlebot" content="index, follow">
@@ -24,6 +27,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="PadCheck">
   <meta property="og:title" content="تست دسته PS5 آنلاین | PadCheck">
   <meta
@@ -31,14 +35,20 @@
     content="سلامت دسته PS5 و دوال‌سنس خود را آنلاین بررسی کنید؛ تست آنالوگ، دریفت، دکمه‌ها، تریگرها و ویبره."
   >
   <meta property="og:url" content="https://padcheck.ir/">
+  <meta property="og:image" content="https://padcheck.ir/pwa/android-chrome-512x512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="PadCheck - تستر دسته PS5 و DualSense">
 
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="تست دسته PS5 آنلاین | PadCheck">
   <meta
     name="twitter:description"
     content="تست آنلاین دسته PS5 و DualSense؛ بررسی آنالوگ، دریفت، دکمه‌ها و ویبره."
   >
+  <meta name="twitter:image" content="https://padcheck.ir/pwa/android-chrome-512x512.png">
+  <meta name="twitter:image:alt" content="PadCheck - تستر دسته PS5 و DualSense">
 
   <!-- Icons -->
   <link rel="apple-touch-icon" sizes="180x180" href="/pwa/apple-touch-icon.png">
@@ -54,8 +64,11 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "PadCheck",
+    "alternateName": "DualSense Tester",
     "url": "https://padcheck.ir/",
     "description": "ابزار آنلاین تست دسته PS5 و DualSense برای بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها و قابلیت‌های کنترلر.",
+    "inLanguage": ["fa", "en"],
+    "featureList": "Button testing, analog stick drift testing, trigger testing, vibration testing, gyroscope and accelerometer display",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Web Browser",
     "isAccessibleForFree": true,
@@ -79,6 +92,17 @@
 <body>
   <div id="app"></div>
   <div id="teleport-container"></div>
+  <noscript>
+    <main>
+      <h1>تست آنلاین دسته PS5 و DualSense | PadCheck</h1>
+      <p>
+        تستر رایگان آنلاین برای بررسی سلامت، دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها،
+        ویبره، ژیروسکوپ و شتاب‌سنج دسته‌های PS5 و DualSense.
+        Free online tester for PS5 and DualSense controller buttons, analog sticks,
+        stick drift, adaptive triggers, vibration and motion sensors.
+      </p>
+    </main>
+  </noscript>
 
   <script type="module" src="/src/main.ts"></script>
 </body>

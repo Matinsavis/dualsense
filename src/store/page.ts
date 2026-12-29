@@ -22,6 +22,33 @@ export const usePageStore = defineStore('page', () => {
 
   const i18n = useI18n()
 
+  const seoMeta = computed(() => {
+    if (i18n.locale.value.toLowerCase().startsWith('fa')) {
+      return {
+        title: 'تست آنلاین دسته PS5 و DualSense | PadCheck',
+        description: 'تست آنلاین دسته PS5 و DualSense؛ بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها، ویبره و سلامت دسته پلی‌استیشن بدون نصب برنامه.',
+        ogLocale: 'fa_IR',
+        ogTitle: 'تست دسته PS5 آنلاین | PadCheck',
+        ogDescription: 'سلامت دسته PS5 و دوال‌سنس خود را آنلاین بررسی کنید؛ تست آنالوگ، دریفت، دکمه‌ها، تریگرها و ویبره.',
+        lang: 'fa',
+        direction: 'rtl' as const,
+      }
+    }
+    return {
+      title: 'Online PS5 & DualSense Controller Tester | PadCheck',
+      description: 'Test your PS5 DualSense controller online. Check buttons, analog sticks, drift, adaptive triggers, vibration, motion sensors and controller health.',
+      ogLocale: 'en_US',
+      ogTitle: 'PS5 & DualSense Controller Tester | PadCheck',
+      ogDescription: 'Test PS5 and DualSense controller buttons, stick drift, triggers, vibration and motion sensors online.',
+      lang: 'en',
+      direction: 'ltr' as const,
+    }
+  })
+
+  function setMetaContent(selector: string, content: string) {
+    document.querySelector(selector)?.setAttribute('content', content)
+  }
+
   const locale = computed({
     get() {
       return i18n.locale.value
@@ -33,7 +60,19 @@ export const usePageStore = defineStore('page', () => {
   })
 
   watch(locale, (value) => {
-    document.documentElement.lang = value
+    document.documentElement.lang = value === 'fa-IR' || value.startsWith('fa')
+      ? 'fa'
+      : value.startsWith('en')
+        ? 'en'
+        : value
+    document.documentElement.dir = seoMeta.value.direction
+    document.title = seoMeta.value.title
+    setMetaContent('meta[name="description"]', seoMeta.value.description)
+    setMetaContent('meta[property="og:locale"]', seoMeta.value.ogLocale)
+    setMetaContent('meta[property="og:title"]', seoMeta.value.ogTitle)
+    setMetaContent('meta[property="og:description"]', seoMeta.value.ogDescription)
+    setMetaContent('meta[name="twitter:title"]', seoMeta.value.ogTitle)
+    setMetaContent('meta[name="twitter:description"]', seoMeta.value.ogDescription)
   }, {
     immediate: true,
   })

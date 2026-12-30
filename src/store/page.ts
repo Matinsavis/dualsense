@@ -25,23 +25,23 @@ export const usePageStore = defineStore('page', () => {
   const seoMeta = computed(() => {
     if (i18n.locale.value.toLowerCase().startsWith('fa')) {
       return {
-        title: 'پدچک | تست آنلاین دسته PS5 و DualSense',
+        title: 'تست آنلاین دسته PS5، دوال‌سنس و دوال‌شاک | پدچک',
         description: 'تست آنلاین دسته PS5، دوال‌سنس DualSense و دوال‌شاک DualShock 4 با پدچک؛ بررسی دکمه‌ها، ورودی آنالوگ و دریفت استیک، تریگرها، ویبره و سنسورها.',
         keywords: 'پدچک, تست دسته PS5, تست دوال سنس, تست DualSense, تست دوال‌شاک, تست DualShock 4, تست دسته PS4, تست سلامت دسته, تست دکمه دسته, تست آنالوگ, تست دریفت دسته, تست دریفت دوال سنس, تست استیک, تست تریگر, تست کنترلر, تستر دسته آنلاین',
         ogLocale: 'fa_IR',
-        ogTitle: 'پدچک | تست دسته PS5 آنلاین',
-        ogDescription: 'با پدچک سلامت دسته PS5 و دوال‌سنس خود را آنلاین بررسی کنید؛ تست آنالوگ، دریفت، دکمه‌ها، تریگرها و ویبره.',
+        ogTitle: 'تست دسته PS5، DualSense و DualShock 4 | پدچک',
+        ogDescription: 'با پدچک ورودی دکمه‌ها، آنالوگ و دریفت احتمالی، تریگرها و سنسورهای دسته‌های PS5 DualSense و PS4 DualShock 4 را بررسی کنید.',
         lang: 'fa',
         direction: 'rtl' as const,
       }
     }
     return {
-      title: 'Online PS5 & DualSense Controller Tester | PadCheck',
+      title: 'Online PS5, DualSense & DualShock 4 Gamepad Tester | PadCheck',
       description: 'Free online gamepad tester for PS5 DualSense and PS4 DualShock 4. Check controller buttons, live analog stick input and drift, triggers, vibration and motion sensors.',
       keywords: 'PadCheck, gamepad tester, controller tester, PS5 controller test, DualSense tester, DualShock 4 tester, PS4 controller test, controller health check, button tester, analog stick tester, joystick test, stick drift test, controller drift test, trigger test, gamepad diagnostics',
       ogLocale: 'en_US',
-      ogTitle: 'PS5 & DualSense Controller Tester | PadCheck',
-      ogDescription: 'Test PS5 and DualSense controller buttons, stick drift, triggers, vibration and motion sensors online.',
+      ogTitle: 'PS5, DualSense & DualShock 4 Controller Tester | PadCheck',
+      ogDescription: 'Test PS5 DualSense and PS4 DualShock 4 buttons, live analog input, possible stick drift, triggers and motion sensors online.'
       lang: 'en',
       direction: 'ltr' as const,
     }

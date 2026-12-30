@@ -23,19 +23,11 @@ app.use(FloatingVue)
 app.use(vaporInteropPlugin)
 
 // #region I18n
-const savedLang = localStorage.getItem('lang')
-let lang = savedLang || navigator.language
-if (!savedLang || !getAvailableLanguages().includes(savedLang)) {
-  let timeZone: string | undefined
-  try {
-    timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone
-  }
-  catch {
-    timeZone = undefined
-  }
-  lang = getInitialLanguage(navigator.languages, timeZone)
-  localStorage.setItem('lang', lang)
-}
+const savedPreference = localStorage.getItem('lang-preference')
+const availableLanguages = getAvailableLanguages()
+const lang = savedPreference && availableLanguages.includes(savedPreference)
+  ? savedPreference
+  : await getInitialLanguage(navigator.languages, Intl.DateTimeFormat().resolvedOptions().timeZone)
 
 export const i18n = createI18n({
   locale: lang,

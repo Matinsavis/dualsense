@@ -26,10 +26,12 @@ const isPersian = computed(() => pageStore.locale.toLowerCase().startsWith('fa')
       </div>
       <nav class="guides" :aria-label="isPersian ? 'راهنماها' : 'Guides'">
         <template v-if="isPersian">
+          <a href="/guides/ps5-controller-tester/">راهنمای تست آنلاین دسته PS5</a>
           <a href="/guides/controller-health/">راهنمای سلامت دسته</a>
           <a href="/guides/stick-drift/">تست و رفع دریفت</a>
         </template>
         <template v-else>
+          <a href="/en/guides/ps5-controller-tester/">PS5 controller testing</a>
           <a href="/en/guides/controller-health/">Controller health</a>
           <a href="/en/guides/stick-drift/">Stick drift guide</a>
         </template>

@@ -41,7 +41,7 @@ export const usePageStore = defineStore('page', () => {
       keywords: 'PadCheck, gamepad tester, controller tester, PS5 controller test, DualSense tester, DualShock 4 tester, PS4 controller test, controller health check, button tester, analog stick tester, joystick test, stick drift test, controller drift test, trigger test, gamepad diagnostics',
       ogLocale: 'en_US',
       ogTitle: 'PS5, DualSense & DualShock 4 Controller Tester | PadCheck',
-      ogDescription: 'Test PS5 DualSense and PS4 DualShock 4 buttons, live analog input, possible stick drift, triggers and motion sensors online.'
+      ogDescription: 'Test PS5 DualSense and PS4 DualShock 4 buttons, live analog input, possible stick drift, triggers and motion sensors online.',
       lang: 'en',
       direction: 'ltr' as const,
     }

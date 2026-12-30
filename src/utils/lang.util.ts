@@ -35,12 +35,55 @@ export function getPreferredLanguage(languages: readonly string[]): string {
   return 'en-US'
 }
 
-export function getInitialLanguage(languages: readonly string[], timeZone?: string): string {
-  const availableLanguages = getAvailableLanguages()
+/**
+ * Pick Persian only for visitors whose Cloudflare edge country is Iran.
+ * The same-origin trace request returns the edge country without sending the
+ * visitor's IP to a separate geolocation provider. Cache the result for 24h.
+ */
+export async function getInitialLanguage(_languages: readonly string[], timeZone?: string): Promise<string> {
+  const cacheKey = 'padcheck-country-language'
+  const cacheMaxAge = 24 * 60 * 60 * 1000
 
-  if (timeZone === 'Asia/Tehran') {
-    return availableLanguages.includes('fa-IR') ? 'fa-IR' : 'en-US'
+  try {
+    const cached = localStorage.getItem(cacheKey)
+    if (cached) {
+      const parsed = JSON.parse(cached) as { language?: string, checkedAt?: number }
+      if (
+        (parsed.language === 'fa-IR' || parsed.language === 'en-US')
+        && typeof parsed.checkedAt === 'number'
+        && Date.now() - parsed.checkedAt < cacheMaxAge
+      ) {
+        return parsed.language
+      }
+    }
+  }
+  catch {
+    // Ignore unavailable or malformed local storage.
   }
 
-  return getPreferredLanguage(languages)
+  try {
+    const response = await fetch('/cdn-cgi/trace', {
+      cache: 'no-store',
+      signal: AbortSignal.timeout(1500),
+    })
+    if (response.ok) {
+      const trace = await response.text()
+      const country = trace.match(/^loc=([A-Z]{2})$/m)?.[1]
+      if (country) {
+        const language = country === 'IR' ? 'fa-IR' : 'en-US'
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify({ language, checkedAt: Date.now() }))
+        }
+        catch {
+          // Language selection still works when storage is unavailable.
+        }
+        return language
+      }
+    }
+  }
+  catch {
+    // Fall back to the Tehran time zone only when edge country lookup fails.
+  }
+
+  return timeZone === 'Asia/Tehran' ? 'fa-IR' : 'en-US'
 }

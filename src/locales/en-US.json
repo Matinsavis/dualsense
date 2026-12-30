@@ -1,6 +1,6 @@
 {
   "application": {
-    "name": "DualSense Tester",
+    "name": "PadCheck — Gamepad Tester",
     "footer": {
       "copyright": "© {year} {'|'} Coded by {author} with ❤"
     }

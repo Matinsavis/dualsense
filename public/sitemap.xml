@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://padcheck.ir/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://padcheck.ir/guides/ps5-controller-tester/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://padcheck.ir/guides/controller-health/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://padcheck.ir/guides/stick-drift/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://padcheck.ir/en/guides/ps5-controller-tester/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://padcheck.ir/en/guides/controller-health/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://padcheck.ir/en/guides/stick-drift/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

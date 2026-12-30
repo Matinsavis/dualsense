@@ -25,23 +25,23 @@ export const usePageStore = defineStore('page', () => {
   const seoMeta = computed(() => {
     if (i18n.locale.value.toLowerCase().startsWith('fa')) {
       return {
-        title: 'تست آنلاین دسته PS5 و DualSense | تست دریفت، دکمه و آنالوگ | پدچک',
-        description: 'تست رایگان آنلاین دسته PS5، دوال‌سنس DualSense و دوال‌شاک 4 با پدچک؛ ورودی دکمه‌ها، موقعیت زنده آنالوگ، دریفت احتمالی و تریگرها را در مرورگر بررسی کنید.',
+        title: 'تست آنلاین دسته PS5 و DualSense | تست دریفت | پدچک',
+        description: 'تست رایگان دسته PS5 و دوال‌سنس DualSense یا دسته PS4 و DualShock 4؛ دکمه‌ها، آنالوگ، دریفت احتمالی و تریگرها را آنلاین بررسی کنید.',
         keywords: 'پدچک, تست آنلاین دسته PS5, تست دسته PS5, تست دوال سنس, تست DualSense, تست دوال‌شاک, تست DualShock 4, تست دسته PS4, تست سلامت دسته, تست دکمه دسته, تست آنالوگ, تست دریفت دسته, تست دریفت دوال سنس, تست استیک, تست تریگر, تست کنترلر, تستر دسته آنلاین',
         ogLocale: 'fa_IR',
         ogTitle: 'تست آنلاین دسته PS5 و DualSense | پدچک',
-        ogDescription: 'دکمه‌ها، آنالوگ‌ها، دریفت احتمالی و تریگرهای دسته‌های DualSense و DualShock 4 را رایگان آنلاین بررسی کنید.',
+        ogDescription: 'دسته PS5 و PS4 را رایگان تست کنید؛ عملکرد دکمه‌ها، آنالوگ‌ها، دریفت احتمالی و تریگرها را در مرورگر ببینید.',
         lang: 'fa',
         direction: 'rtl' as const,
       }
     }
     return {
-      title: 'PS5 Controller Tester Online | DualSense & DualShock 4 | PadCheck',
-      description: 'Free online PS5 DualSense and PS4 DualShock 4 controller tester. Check button inputs, live analog stick position, possible stick drift and triggers in your browser.',
+      title: 'PS5 Controller Tester – DualSense & PS4 | PadCheck',
+      description: 'Test your PS5 DualSense or PS4 DualShock 4 online for free. Check buttons, analog sticks, stick drift, triggers and controller inputs with PadCheck.',
       keywords: 'PadCheck, online controller tester, PS5 controller tester, DualSense tester, DualShock 4 tester, PS4 controller test, gamepad tester, button tester, analog stick test, joystick drift test, stick drift test, controller input test',
       ogLocale: 'en_US',
-      ogTitle: 'PS5 Controller Tester Online | DualSense & DualShock 4 | PadCheck',
-      ogDescription: 'Free online tester for DualSense and DualShock 4. Check buttons, live analog sticks, possible drift and triggers.',
+      ogTitle: 'Free PS5 Controller Tester for DualSense & PS4 | PadCheck',
+      ogDescription: 'Test DualSense and DualShock 4 controllers for free. Check buttons, analog sticks, possible stick drift and triggers online.',
       lang: 'en',
       direction: 'ltr' as const,
     }

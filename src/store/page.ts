@@ -26,7 +26,8 @@ export const usePageStore = defineStore('page', () => {
     if (i18n.locale.value.toLowerCase().startsWith('fa')) {
       return {
         title: 'پدچک | تست آنلاین دسته PS5 و DualSense',
-        description: 'پدچک تستر رایگان و آنلاین دسته PS5 و DualSense؛ بررسی دکمه‌ها، آنالوگ‌ها، دریفت، تریگرها، ویبره و سلامت دسته پلی‌استیشن بدون نصب برنامه.',
+        description: 'تست آنلاین دسته PS5، دوال‌سنس DualSense و دوال‌شاک DualShock 4 با پدچک؛ بررسی دکمه‌ها، ورودی آنالوگ و دریفت استیک، تریگرها، ویبره و سنسورها.',
+        keywords: 'پدچک, تست دسته PS5, تست دوال سنس, تست DualSense, تست دوال‌شاک, تست DualShock 4, تست دسته PS4, تست سلامت دسته, تست دکمه دسته, تست آنالوگ, تست دریفت دسته, تست دریفت دوال سنس, تست استیک, تست تریگر, تست کنترلر, تستر دسته آنلاین',
         ogLocale: 'fa_IR',
         ogTitle: 'پدچک | تست دسته PS5 آنلاین',
         ogDescription: 'با پدچک سلامت دسته PS5 و دوال‌سنس خود را آنلاین بررسی کنید؛ تست آنالوگ، دریفت، دکمه‌ها، تریگرها و ویبره.',
@@ -36,7 +37,8 @@ export const usePageStore = defineStore('page', () => {
     }
     return {
       title: 'Online PS5 & DualSense Controller Tester | PadCheck',
-      description: 'Test your PS5 DualSense controller online. Check buttons, analog sticks, drift, adaptive triggers, vibration, motion sensors and controller health.',
+      description: 'Free online gamepad tester for PS5 DualSense and PS4 DualShock 4. Check controller buttons, live analog stick input and drift, triggers, vibration and motion sensors.',
+      keywords: 'PadCheck, gamepad tester, controller tester, PS5 controller test, DualSense tester, DualShock 4 tester, PS4 controller test, controller health check, button tester, analog stick tester, joystick test, stick drift test, controller drift test, trigger test, gamepad diagnostics',
       ogLocale: 'en_US',
       ogTitle: 'PS5 & DualSense Controller Tester | PadCheck',
       ogDescription: 'Test PS5 and DualSense controller buttons, stick drift, triggers, vibration and motion sensors online.',
@@ -55,7 +57,7 @@ export const usePageStore = defineStore('page', () => {
     },
     set(val: string) {
       i18n.locale.value = val
-      localStorage.setItem('lang', val)
+      localStorage.setItem('lang-preference', val)
     },
   })
 
@@ -68,6 +70,7 @@ export const usePageStore = defineStore('page', () => {
     document.documentElement.dir = seoMeta.value.direction
     document.title = seoMeta.value.title
     setMetaContent('meta[name="description"]', seoMeta.value.description)
+    setMetaContent('meta[name="keywords"]', seoMeta.value.keywords)
     setMetaContent('meta[property="og:locale"]', seoMeta.value.ogLocale)
     setMetaContent('meta[property="og:title"]', seoMeta.value.ogTitle)
     setMetaContent('meta[property="og:description"]', seoMeta.value.ogDescription)
